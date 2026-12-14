@@ -1,1 +1,2 @@
-Plaats alle bestanden samen op HTTPS. Open index.html in Safari en kies Deel > Zet op beginscherm. Open eenmaal online voor offline cache. Habit-back-up staat los van trainingsback-up. Meldingen via Apple Opdrachten; geen externe AI.
+FORGE 3.1 beta 1
+Vervang index.html, sw.js, manifest.webmanifest en beide iconen. Behoud je bestaande cloud-config.js en database. Maak eerst een export. Profielfoto wordt als gecomprimeerde JPEG in het bestaande privé profiel opgeslagen; geen aparte Storage-bucket nodig. Cloud en iPhone nog niet live getest.
